@@ -1,5 +1,7 @@
 There were many breaking changes with the release of 2.x, this document to will help you migrate to the new version of ModClean successfully.
 
+### ModClean 2.x requires Node v6.9+
+
 Please be aware of the following breaking changes and update accordingly:
 
 # ModClean Module
