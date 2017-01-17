@@ -1,3 +1,12 @@
+**Information:**  
+[Wiki Home](https://github.com/ModClean/modclean/wiki)  
+[Migrating to 2.x](https://github.com/ModClean/modclean/wiki/Migrating-to-2.x)  
+[Benchmarks](https://github.com/ModClean/modclean/wiki/Benchmarks)
+
+**Documentation:**  
+[CLI Documentation](https://github.com/ModClean/modclean/wiki/CLI)  
+[API Documentation](https://github.com/ModClean/modclean/wiki/API)
+
 **Github:**  
 [ModClean Benchmark](https://github.com/ModClean/modclean-benchmark)  
 [ModClean Patterns Default](https://github.com/ModClean/modclean-patterns-default)  

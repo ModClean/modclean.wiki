@@ -1,15 +1,15 @@
 When ModClean is installed locally to your project, you gain access to the programmatic API. Using the API allows for further customization of how ModClean works and allows you to integrate it into your build/CI process.
 
-* [Install](#Install)
-* [Usage](#Usage)
-    - [Options](#Options)
-    - [Module](#Module)
-    - [ModClean Class](#ModClean-Class)
-        + [Methods](#Methods)
-        + [Properties](#Properties)
-        + [Events](#Events)
-        + [Error Object](#Error-Object)
-    - [Examples](#Examples)
+* [Install](#install)
+* [Usage](#usage)
+    - [Options](#options)
+    - [Module](#module)
+    - [ModClean Class](#modclean-class)
+        + [Methods](#methods)
+        + [Properties](#properties)
+        + [Events](#events)
+        + [Error Object](#error-object)
+    - [Examples](#examples)
 
 # Install
 
@@ -78,7 +78,7 @@ Whether the script should exit with a filesystem error if one is encountered. Th
 *(Boolean)* **Default:** `false`  
 Whether to run in test mode. If set to `true` everything will run (including all events), although the files will not actually be deleted from the filesystem. This is useful when you need to analyze the files to be deleted before actually deleting them.
 
-
+---
 
 ## Module
 These are the methods and properties exported when calling `const modclean = require('modclean');`.
@@ -113,7 +113,7 @@ modclean(function(err, results) {
 #### modclean.ModClean([options][,cb])
 Access to the ModClean class constructor.
 
-
+---
 
 ## ModClean Class
 You can gain access to the ModClean Class using the following example:
@@ -273,7 +273,7 @@ Emitted if there was an error thrown while deleting a file/folder. Will emit eve
 
 | Argument | Type   | Description                    |
 |----------|--------|--------------------------------|
-| `err`    | Error  | [Error Object](#Error-Object)  |
+| `err`    | Error  | [Error Object](#error-object)  |
 | `err.file` | String | The file that caused the error |
 
 #### error
@@ -281,7 +281,7 @@ Emitted if there was an error thrown while searching for files.
 
 | Argument | Type  | Description  |
 |----------|-------|--------------|
-| `err`    | Error | [Error Object](#Error-Object) |
+| `err`    | Error | [Error Object](#error-object) |
 
 #### beforeEmptyDirs
 Emitted before finding/removing empty directories.
@@ -312,7 +312,7 @@ Emitted if an error occurred while deleting an empty directory.
 
 | Argument  | Type   | Description                             |
 |-----------|--------|-----------------------------------------|
-| `err`     | Error  | [Error Object](#Error-Object)           |
+| `err`     | Error  | [Error Object](#error-object)           |
 | `err.dir` | String | The directory path that caused an error |
 
 
@@ -330,7 +330,7 @@ New in ModClean 2.1.0, errors are now stored in a new format on the class instan
 
 By default, all error objects will contain the properties `error` which will equal a JavaScript Error and `method` which will be a string method name in which the error occurred. Some errors may include additional properties such as `file` and `dir` to provide more context on what failed.
 
-
+---
 
 ## Examples
 The folllowing examples will help you get started using the API. If you want to see a real-world example, see the source of the [CLI](https://github.com/ModClean/modclean/blob/master/bin/modclean.js).
