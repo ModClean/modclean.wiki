@@ -5,7 +5,8 @@
 
 **Documentation:**  
 [CLI Documentation](https://github.com/ModClean/modclean/wiki/CLI)  
-[API Documentation](https://github.com/ModClean/modclean/wiki/API)
+[API Documentation](https://github.com/ModClean/modclean/wiki/API)  
+[Custom Pattern Plugins](https://github.com/ModClean/modclean/wiki/Custom-Pattern-Plugins)
 
 **Github:**  
 [ModClean Benchmark](https://github.com/ModClean/modclean-benchmark)  
