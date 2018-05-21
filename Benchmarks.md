@@ -34,9 +34,9 @@ Times:
 
 </details>
 
-> **Author:** kross
-> **Last Updated:** 5/21/2018
-> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ
+> **Author:** kross  
+> **Last Updated:** 5/21/2018  
+> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ  
 > **Versions:** ModClean 3.0.0-beta.1, Node 8.11.2, NPM 6.0.1
 
 ## Grunt
@@ -52,7 +52,10 @@ modclean-benchmark -m grunt,grunt-contrib-clean,grunt-contrib-concat,grunt-contr
 | Reduction       | **456**     | **79**        | **1.57 MB** |
 
 <details>
-<summary>Additional Stats</summary><br>
+<summary>Additional Stats</summary>
+
+<br>
+
 ```
 Modules:         grunt, grunt-contrib-clean, grunt-contrib-concat, grunt-contrib-copy, grunt-contrib-uglify
 Patterns:        default:safe
@@ -67,11 +70,12 @@ Times:
        ModClean Run: 0 minutes, 0 seconds
        Total Time:   0 minutes, 6 seconds
 ```
+
 </details>
 
-> **Author:** kross
-> **Last Updated:** 5/21/2018
-> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ
+> **Author:** kross  
+> **Last Updated:** 5/21/2018  
+> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ  
 > **Versions:** ModClean 3.0.0-beta.1, Node 8.11.2, NPM 6.0.1
 
 ## NPM Most Depended-upon (5/21/2018)
@@ -87,7 +91,10 @@ modclean-benchmark -m lodash,request,chalk,express,react,async,commander,bluebir
 | Reduction       | **483**     | **19**        | **2.11 MB** |
 
 <details>
-<summary>Additional Stats</summary><br>
+<summary>Additional Stats</summary>
+
+<br>
+
 ```
 Modules:         lodash, request, chalk, express, react, async, commander, bluebird, moment, debug
 Patterns:        default:safe
@@ -102,11 +109,12 @@ Times:
        ModClean Run: 0 minutes, 0 seconds
        Total Time:   0 minutes, 6 seconds
 ```
+
 </details>
 
-> **Author:** kross
-> **Last Updated:** 5/21/2018
-> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ
+> **Author:** kross  
+> **Last Updated:** 5/21/2018  
+> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ  
 > **Versions:** ModClean 3.0.0-beta.1, Node 8.11.2, NPM 6.0.1
 
 ## Application Framework Example
@@ -122,7 +130,10 @@ modclean-benchmark -m async,body-parser,colors,compression,cookie-parser,edge,ex
 | Reduction       | **2,365**   | **314**       | **6.93 MB** |
 
 <details>
-<summary>Additional Stats</summary><br>
+<summary>Additional Stats</summary>
+
+<br>
+
 ```
 Modules:         async, body-parser, colors, compression, cookie-parser, edge, express, express-debug, express-session, fs-extra, glob, humanize, jade, js-yaml, less, mime, moment, mongoose, ms, multer, node-uuid, numeral, on-finished, serve-favicon, lodash
 Patterns:        default:safe
@@ -137,11 +148,12 @@ Times:
        ModClean Run: 0 minutes, 1 second
        Total Time:   0 minutes, 41 seconds
 ```
+
 </details>
 
-> **Author:** kross
-> **Last Updated:** 5/21/2018
-> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ
+> **Author:** kross  
+> **Last Updated:** 5/21/2018  
+> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ  
 > **Versions:** ModClean 3.0.0-beta.1, Node 8.11.2, NPM 6.0.1
 
 ### With all Pattern Rules:
@@ -156,7 +168,10 @@ modclean-benchmark -m async,body-parser,colors,compression,cookie-parser,edge,ex
 | Reduction       | **2,611**   | **323**       | **10.53 MB** |
 
 <details>
-<summary>Additional Stats</summary><br>
+<summary>Additional Stats</summary>
+
+<br>
+
 ```
 Modules:         async, body-parser, colors, compression, cookie-parser, edge, express, express-debug, express-session, fs-extra, glob, humanize, jade, js-yaml, less, mime, moment, mongoose, ms, multer, node-uuid, numeral, on-finished, serve-favicon, lodash
 Patterns:        default:*
@@ -171,9 +186,10 @@ Times:
        ModClean Run: 0 minutes, 1 second
        Total Time:   0 minutes, 38 seconds
 ```
+
 </details>
 
-> **Author:** kross
-> **Last Updated:** 5/21/2018
-> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ
+> **Author:** kross  
+> **Last Updated:** 5/21/2018  
+> **Environment:** MacBookPro11,5 Mac OS X 10.13.5 Intel® Core™ i7-4980HQ  
 > **Versions:** ModClean 3.0.0-beta.1, Node 8.11.2, NPM 6.0.1
