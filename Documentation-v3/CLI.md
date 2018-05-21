@@ -8,7 +8,7 @@ npm install -g modclean
 
 ## Usage
 
-    modclean [-tsiPevrkhV] [-p, --path=string] [-D, --modules-dir=string] [-n, --patterns=list] [-a, --additional-patterns=list] [-I, --ignore=list]
+    modclean [-tsPevfrkml] [-p, --path=string] [-D, --modules-dir=string] [-n, --patterns=list] [-a, --additional-patterns=list] [-I, --ignore=list]
 
 ### Options
 
@@ -38,9 +38,6 @@ Run in test mode which will do everything ModClean does except delete the files.
 #### -s, --case-sensitive
 When files are searched, they are searched using case sensitive matching. (ex. `README.md` pattern would not match `readme.md` files)
 
-#### -i, --interactive
-Run in interactive mode. For each file found, you will be prompted whether you want to delete or skip.
-
 #### -P, --no-progress
 Turns off the progress bar when files are being deleted.
 
@@ -58,6 +55,12 @@ Whether to halt the process when an error is encountered. The process is only ha
 
 #### -v, --verbose
 Runs in verbose mode. This will display much more information during the process.
+
+#### -f, --follow-symlink
+Clean symlinked packages as well.
+
+#### -m, --modules
+Force deletion of modules that are matched by the patterns.
 
 #### -r, --run
 Run the utility immediately without displaying the warning.
@@ -97,5 +100,5 @@ $ modclean -t --patterns="default:*"
 
 **Run with various options:**
 ```bash
-$ modclean -kie --no-dotfiles
+$ modclean -kem --no-dotfiles
 ```

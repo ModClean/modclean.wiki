@@ -78,6 +78,10 @@ Whether the script should exit with a filesystem error if one is encountered. Th
 *(Boolean)* **Default:** `false`  
 Whether to run in test mode. If set to `true` everything will run (including all events), although the files will not actually be deleted from the filesystem. This is useful when you need to analyze the files to be deleted before actually deleting them.
 
+#### followSymlink
+*(Boolean)* **Default:** `false`  - *Since 2.1.1*
+Force deletion to be done also in symlinked packages (when using npm link).
+
 ---
 
 ## Module

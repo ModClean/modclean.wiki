@@ -1,4 +1,5 @@
 ## Information
+* [Migrating to 3.x](https://github.com/ModClean/modclean/wiki/Migrating-to-3.x)
 * [Migrating to 2.x](https://github.com/ModClean/modclean/wiki/Migrating-to-2.x)
 * [Benchmarks](https://github.com/ModClean/modclean/wiki/Benchmarks)
 
@@ -15,9 +16,11 @@
         + [Options](https://github.com/ModClean/modclean/wiki/API#options)
         + [Module](https://github.com/ModClean/modclean/wiki/API#module)
         + [ModClean Class](https://github.com/ModClean/modclean/wiki/API#modclean-class)
-            * [Methods](https://github.com/ModClean/modclean/wiki/API#methods)
+            * [Public Methods](https://github.com/ModClean/modclean/wiki/API#public-methods)
+            * [Internal Methods](https://github.com/ModClean/modclean/wiki/API#internal-methods)
             * [Properties](https://github.com/ModClean/modclean/wiki/API#properties)
             * [Events](https://github.com/ModClean/modclean/wiki/API#events)
+            * [File Object](https://github.com/ModClean/modclean/wiki/API#file-object)
             * [Error Object](https://github.com/ModClean/modclean/wiki/API#error-object)
         + [Examples](https://github.com/ModClean/modclean/wiki/API#examples)
 * [Custom Pattern Plugins](https://github.com/ModClean/modclean/wiki/Custom-Pattern-Plugins)
