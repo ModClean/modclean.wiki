@@ -13,7 +13,7 @@ modclean-benchmark -m express,lodash,moment,async --patterns="default:safe"
 | Reduction       | **170**     | **2**         | **677.89 KB** |
 
 <details>
-<summary>Additional Stats</summary><br>
+<summary>Additional Stats</summary>test
 ```
 Modules:         express, lodash, moment, async
 Patterns:        default:safe
