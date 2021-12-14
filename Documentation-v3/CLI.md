@@ -80,7 +80,7 @@ $ modclean
 
 **Run with custom patterns and ignore lists:**
 ```bash
-$ modclean --patterns="default:safe,default:caution" --additional-patterns="*.xls?x,*.ppt?x,*.rtf" --ignore="validate-npm-license,readme*"
+$ modclean --patterns="default:safe,default:caution" --additional-patterns="*.xls?(x),*.ppt?(x),*.rtf" --ignore="validate-npm-license,readme*"
 ```
 
 **Run in a different cwd:**
